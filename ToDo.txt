@@ -1,0 +1,7 @@
+Background subtraction (noise is too loud!)
+Don't normalize ImageLabel by default (need to change addItem to setImage? ) Done?
+full screen
+	Gain
+	Camera NAme
+	diameters
+	A way to turn off cuts

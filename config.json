@@ -1,0 +1,18 @@
+{
+  "40083673": {
+    "Gain": 0,
+    "ExposureTime": 100000,
+    "nDiameters": 10,
+    "diameterMode": "1/e2",
+    "mmPerPx": 0.005,
+    "LogSeconds": 1200
+  },
+  "21834785": {
+    "Gain": 0,
+    "ExposureTime": 100000,
+    "nDiameters": 100,
+    "diameterMode": "1/e2",
+    "mmPerPx": 1.0,
+    "LogSeconds": 600
+  }
+}

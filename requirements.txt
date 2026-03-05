@@ -1,0 +1,6 @@
+PyQt6
+pyqtgraph == 0.13.7
+pathlib
+numpy == 2.3.5
+datetime
+pypylon
